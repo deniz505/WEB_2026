@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okul Kantini</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+    <h1>🏫 Okul Kantini</h1>
+
+    <div class="urunler">
+
+        <div class="urun" onclick="urunEkle('Tost', 40)">
+            <div class="emoji">🥪</div>
+            <p>Tost</p>
+            <b>40 TL</b>
+        </div>
+
+        <div class="urun" onclick="urunEkle('Ayran', 15)">
+            <div class="emoji">🥛</div>
+            <p>Ayran</p>
+            <b>15 TL</b>
+        </div>
+
+        <div class="urun" onclick="urunEkle('Meyve suyu', 20)">
+            <div class="emoji">🧃</div>
+            <p>Meyve suyu</p>
+            <b>20 TL</b>
+        </div>
+
+        <div class="urun" onclick="urunEkle('Simit', 12)">
+            <div class="emoji">🥯</div>
+            <p>Simit</p>
+            <b>12 TL</b>
+        </div>
+
+        <div class="urun" onclick="urunEkle('Elma', 10)">
+            <div class="emoji">🍎</div>
+            <p>Elma</p>
+            <b>10 TL</b>
+        </div>
+
+        <div class="urun" onclick="urunEkle('Kek', 25)">
+            <div class="emoji">🧁</div>
+            <p>Kek</p>
+            <b>25 TL</b>
+        </div>
+
+    </div>
+
+    <div class="fis">
+
+        <h2>🧾 Fiş</h2>
+
+        <ul id="fisListesi"></ul>
+
+        <h2 id="toplam">Toplam: 0 TL</h2>
+
+        <button onclick="fisTemizle()">Fişi Temizle</button>
+
+    </div>
+
+    <script src="kod.js"></script>
+
+</body>
+</html>

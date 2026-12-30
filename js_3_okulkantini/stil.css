@@ -1,0 +1,101 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffdf91, #ffaaa0);
+    color: #38251c;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 22px;
+}
+
+.urunler {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 520px;
+    margin: auto;
+}
+
+.urun {
+    background-color: white;
+    border-radius: 17px;
+    padding: 20px 10px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.urun:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.emoji {
+    font-size: 42px;
+}
+
+.urun p {
+    margin: 8px 0 3px;
+}
+
+.urun b {
+    font-size: 16px;
+}
+
+.fis {
+    background-color: white;
+    max-width: 480px;
+    min-height: 270px;
+    margin: 20px auto;
+    padding: 18px;
+    border-radius: 17px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.fis h2 {
+    font-size: 23px;
+}
+
+#fisListesi {
+    padding-left: 20px;
+    min-height: 45px;
+}
+
+#fisListesi li {
+    margin-bottom: 7px;
+}
+
+#toplam {
+    margin-top: 25px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e52227;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #bd171c;
+}
+
+@media (max-width: 450px) {
+    .urunler {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
