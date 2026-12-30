@@ -1,0 +1,54 @@
+
+body {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+.oyun-kutusu {
+    background-color: #fafafa;
+    width: 300px;
+    height: 300px;
+    margin-top: 20px;
+    border: 1px solid gray;
+    border-radius: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 0;
+}
+
+#sayac {
+    width: 100px;
+    height: 100px;
+    background-color: burlywood;
+    border: 1px solid gray;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#sayac:active {
+    transform: scale(0.95);
+}
+
+p {
+    font-size: 15px;
+}
+
+button {
+    cursor: pointer;
+    font-size: 14px;
+}
