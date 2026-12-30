@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vücut Kitle İndeksi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vücut Kitle İndeksi</h1>
+
+        <label>Boyunuz (cm):</label>
+        <input type="number" id="boy" placeholder="Örn: 175">
+
+        <label>Kilonuz (kg):</label>
+        <input type="number" id="kilo" placeholder="Örn: 70">
+
+        <button onclick="hesapla()">Hesapla</button>
+
+        <h2 id="sonuc"></h2>
+        <p id="durum"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
